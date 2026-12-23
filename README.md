@@ -1,5 +1,8 @@
 # Portfolio contact form
 
+The portfolio supports Uzbek, English, and Russian, along with dark and light
+themes. Language and theme preferences are saved in the browser.
+
 The contact form uses the Vercel serverless function in `api/contact.js` to send
 submissions to Telegram. The bot token is only used on the server and must never
 be added to HTML, JavaScript, or other public files.

@@ -1,5 +1,35 @@
 @use "variables" as *;
 
+:root {
+  color-scheme: dark;
+  --color-bg: #1b1f2a;
+  --color-surface: #222734;
+  --color-surface-light: #282e3d;
+  --color-text: #f4f6fb;
+  --color-muted: #a7adbb;
+  --color-accent: #65ed68;
+  --color-accent-dark: #2cbd53;
+  --color-border: rgb(255 255 255 / 8%);
+  --color-border-strong: rgb(255 255 255 / 16%);
+  --color-inset: #1c212c;
+  --color-mobile-nav: rgb(27 31 42 / 98%);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --color-bg: #f5f7fb;
+  --color-surface: #fff;
+  --color-surface-light: #e9edf4;
+  --color-text: #1b2230;
+  --color-muted: #586273;
+  --color-accent: #247a32;
+  --color-accent-dark: #176129;
+  --color-border: rgb(27 34 48 / 11%);
+  --color-border-strong: rgb(27 34 48 / 20%);
+  --color-inset: #f1f4f8;
+  --color-mobile-nav: rgb(245 247 251 / 98%);
+}
+
 * {
   box-sizing: border-box;
 }

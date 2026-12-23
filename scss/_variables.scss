@@ -1,10 +1,11 @@
-$color-bg: #1b1f2a;
-$color-surface: #222734;
-$color-surface-light: #282e3d;
-$color-text: #f4f6fb;
-$color-muted: #a7adbb;
-$color-accent: #65ed68;
-$color-accent-dark: #2cbd53;
+$color-bg: var(--color-bg);
+$color-surface: var(--color-surface);
+$color-surface-light: var(--color-surface-light);
+$color-inset: var(--color-inset);
+$color-text: var(--color-text);
+$color-muted: var(--color-muted);
+$color-accent: var(--color-accent);
+$color-accent-dark: var(--color-accent-dark);
 $font-body: "DM Sans", sans-serif;
 $font-heading: "Space Grotesk", sans-serif;
 $container-width: 1180px;

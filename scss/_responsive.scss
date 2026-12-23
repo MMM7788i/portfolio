@@ -12,12 +12,8 @@
   }
 
   .hero-grid {
-    grid-template-columns: 1.1fr 0.9fr;
+    grid-template-columns: 1fr;
     gap: 15px;
-  }
-
-  .hero-visual {
-    min-height: 340px;
   }
 
   .about-grid {
@@ -66,7 +62,7 @@
     align-items: center;
     justify-content: center;
     gap: 5px;
-    border: 1px solid rgb(255 255 255 / 12%);
+    border: 1px solid var(--color-border-strong);
     border-radius: 12px;
     background: $color-surface;
     cursor: pointer;
@@ -103,7 +99,7 @@
     align-items: center;
     justify-content: center;
     gap: 27px;
-    background: rgb(27 31 42 / 98%);
+    background: var(--color-mobile-nav);
     opacity: 0;
     pointer-events: none;
     transform: translateY(-10px);
@@ -123,6 +119,31 @@
     font-size: 1.35rem;
   }
 
+  .header-controls {
+    position: relative;
+    z-index: 22;
+    gap: 7px;
+  }
+
+  .theme-toggle {
+    width: 40px;
+    padding: 0;
+  }
+
+  .theme-toggle span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+  }
+
+  .language-select {
+    min-height: 40px;
+  }
+
   .hero {
     padding-top: 110px;
     padding-bottom: 84px;
@@ -134,7 +155,6 @@
   }
 
   .hero-copy {
-    order: 2;
     text-align: center;
   }
 
@@ -163,25 +183,6 @@
 
   .hero-socials {
     margin-top: 25px;
-  }
-
-  .hero-visual {
-    min-height: 0;
-    margin-bottom: 22px;
-  }
-
-  .portrait-frame {
-    width: min(78vw, 330px);
-  }
-
-  .floating-note {
-    right: -1%;
-    bottom: 10%;
-    padding: 9px 12px 9px 9px;
-  }
-
-  .scroll-hint {
-    display: none;
   }
 
   .about-grid {
@@ -256,10 +257,6 @@
     min-height: 47px;
     padding-inline: 17px;
     font-size: 0.84rem;
-  }
-
-  .portrait-frame {
-    width: min(77vw, 285px);
   }
 
   .stats-grid {

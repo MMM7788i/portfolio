@@ -1,14 +1,15 @@
 <!doctype html>
-<html lang="en">
+<html lang="uz">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Muhammad-Ali Mardonov — a frontend developer creating modern, user-friendly websites."
+      content="Muhammad-Ali Mardonov — zamonaviy va qulay veb-saytlar yaratuvchi frontend dasturchi."
+      data-i18n="meta.description"
     />
     <meta name="theme-color" content="#1b1f2a" />
-    <title>Muhammad-Ali Mardonov | Frontend Developer</title>
+    <title data-i18n="meta.title">Muhammad-Ali Mardonov | Frontend dasturchi</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -21,31 +22,66 @@
   <body>
     <header class="site-header" id="top">
       <div class="container header-inner">
-        <a class="brand" href="#top" aria-label="Home">
+        <a
+          class="brand"
+          href="#top"
+          aria-label="Bosh sahifa"
+          data-i18n-aria-label="nav.home"
+        >
           Portfolio<span>.</span>
         </a>
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-label="Open menu"
-          aria-expanded="false"
-          aria-controls="primary-navigation"
-        >
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
         <nav
           class="site-nav"
           id="primary-navigation"
-          aria-label="Main navigation"
+          aria-label="Asosiy navigatsiya"
+          data-i18n-aria-label="nav.label"
         >
-          <a class="nav-link is-active" href="#home">Home</a>
-          <a class="nav-link" href="#about">About</a>
-          <a class="nav-link" href="#skills">Skills</a>
-          <a class="nav-link" href="#portfolio">Portfolio</a>
-          <a class="nav-link" href="#contact">Contact</a>
+          <a class="nav-link is-active" href="#home" data-i18n="nav.home">Bosh sahifa</a>
+          <a class="nav-link" href="#about" data-i18n="nav.about">Men haqimda</a>
+          <a class="nav-link" href="#skills" data-i18n="nav.skills">Ko‘nikmalar</a>
+          <a class="nav-link" href="#portfolio" data-i18n="nav.portfolio">Portfolio</a>
+          <a class="nav-link" href="#contact" data-i18n="nav.contact">Aloqa</a>
         </nav>
+        <div class="header-controls">
+          <select
+            class="language-select"
+            aria-label="Tilni tanlang"
+            data-i18n-aria-label="language.label"
+          >
+            <option value="uz">UZ</option>
+            <option value="en">EN</option>
+            <option value="ru">RU</option>
+          </select>
+          <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Yorug‘ rejimga o‘tish"
+            title="Yorug‘ rejimga o‘tish"
+            data-i18n-aria-label="theme.toLight"
+            data-i18n-title="theme.toLight"
+          >
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z" />
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+            </svg>
+            <span data-i18n="theme.toLight">Yorug‘ rejim</span>
+          </button>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Menyuni ochish"
+            data-i18n-aria-label="menu.open"
+            aria-expanded="false"
+            aria-controls="primary-navigation"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
       </div>
     </header>
 
@@ -53,29 +89,28 @@
       <section class="hero section" id="home">
         <div class="container hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow"><span class="status-dot"></span> Hello, I'm</p>
+            <p class="eyebrow"><span class="status-dot"></span> <span data-i18n="hero.greeting">Salom, men</span></p>
             <h1>Muhammad-Ali <span>Mardonov</span></h1>
-            <p class="hero-role">A <span>Frontend Developer</span></p>
+            <p class="hero-role"><span data-i18n="hero.role">Frontend dasturchi</span></p>
             <p class="hero-description">
-              I turn ideas into modern, fast, and user-friendly websites. Every
-              detail is crafted with care to create a simple, seamless
-              experience.
+              <span data-i18n="hero.description">G‘oyalarni zamonaviy, tezkor va foydalanish uchun qulay veb-saytlarga aylantiraman. Har bir detal sodda va yoqimli tajriba yaratish uchun puxta ishlanadi.</span>
             </p>
             <div class="hero-actions">
               <a class="button button-primary" href="#portfolio">
-                View my work
+                <span data-i18n="hero.work">Ishlarimni ko‘rish</span>
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M5 12h14M13 5l7 7-7 7" />
                 </svg>
               </a>
-              <a class="button button-quiet" href="#contact">Get in touch</a>
+              <a class="button button-quiet" href="#contact" data-i18n="hero.contact">Bog‘lanish</a>
             </div>
-            <div class="hero-socials" aria-label="Social links">
+            <div class="hero-socials" aria-label="Ijtimoiy tarmoqlar" data-i18n-aria-label="social.label">
               <a
                 href="https://github.com/MMM7788i?tab=repositories"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="GitHub repositories"
+                aria-label="GitHub repozitoriylari"
+                data-i18n-aria-label="social.github"
               >
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path
@@ -83,62 +118,43 @@
                   />
                 </svg>
               </a>
-              <a href="#contact" aria-label="LinkedIn">
+              <a href="#contact" aria-label="LinkedIn" data-i18n-aria-label="social.linkedin">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M4 9v11M4 4v.1M9 20v-6a5 5 0 0 1 10 0v6M9 9v11" />
                 </svg>
               </a>
-              <a href="#contact" aria-label="Telegram">
+              <a href="#contact" aria-label="Telegram" data-i18n-aria-label="social.telegram">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13" />
                 </svg>
               </a>
             </div>
           </div>
-          <div class="hero-visual">
-            <div class="portrait-frame">
-              <div class="portrait-orbit"></div>
-              <div class="portrait-image-wrap">
-                <img
-                  src="images/muhammad-ali-mardonov.jpg"
-                  alt="Muhammad-Ali Mardonov at work"
-                  fetchpriority="high"
-                />
-              </div>
-            </div>
-          </div>
         </div>
-        <a class="scroll-hint" href="#about">
-          <span></span>
-          Scroll to explore
-        </a>
       </section>
 
       <section class="section about-section" id="about">
         <div class="container about-grid">
           <div class="section-heading">
-            <p class="eyebrow">About me</p>
-            <h2>Good design means<br /><span>a better experience.</span></h2>
+            <p class="eyebrow" data-i18n="about.label">Men haqimda</p>
+            <h2><span class="heading-line" data-i18n="about.heading1">Yaxshi dizayn —</span><br /><span data-i18n="about.heading2">yaxshiroq tajriba.</span></h2>
           </div>
           <div class="about-content">
             <p>
-              I'm Muhammad-Ali Mardonov, a frontend developer passionate about
-              building attractive, easy-to-use digital products. I combine
-              thoughtful design with clean code to create websites that work
-              beautifully on every screen.
+              <span data-i18n="about.description">Men Muhammad-Ali Mardonovman — jozibali va qulay raqamli mahsulotlar yaratishga qiziqadigan frontend dasturchiman. Har qanday ekranda a’lo ishlaydigan saytlar yaratish uchun puxta dizaynni toza kod bilan uyg‘unlashtiraman.</span>
             </p>
             <div class="stats-grid">
               <div class="stat-card">
                 <strong>100<span>%</span></strong>
-                <span>Care and commitment</span>
+                <span data-i18n="about.stat1">E’tibor va mas’uliyat</span>
               </div>
               <div class="stat-card">
                 <strong>24<span>/7</span></strong>
-                <span>Learning and growing</span>
+                <span data-i18n="about.stat2">O‘rganish va rivojlanish</span>
               </div>
               <div class="stat-card">
                 <strong>4<span>+</span></strong>
-                <span>Core tools and skills</span>
+                <span data-i18n="about.stat3">Asosiy vosita va ko‘nikmalar</span>
               </div>
             </div>
           </div>
@@ -148,36 +164,35 @@
       <section class="section skills-section" id="skills">
         <div class="container">
           <div class="section-heading section-heading-centered">
-            <p class="eyebrow">What I do</p>
-            <h2>My core <span>skills</span></h2>
+            <p class="eyebrow" data-i18n="skills.label">Nimalar qilaman</p>
+            <h2><span data-i18n="skills.heading1">Asosiy</span> <span data-i18n="skills.heading2">ko‘nikmalarim</span></h2>
             <p class="section-intro">
-              The tools I use to turn ideas into polished, high-quality web
-              experiences.
+              <span data-i18n="skills.intro">G‘oyalarni puxta va sifatli veb-tajribalarga aylantirishda foydalanadigan vositalarim.</span>
             </p>
           </div>
           <div class="skills-grid">
             <article class="skill-card">
               <div class="skill-icon skill-icon-html">5</div>
               <h3>HTML</h3>
-              <p>Semantic markup and accessible page structure.</p>
+              <p data-i18n="skills.html">Semantik belgilash va qulay sahifa tuzilmasi.</p>
               <div class="skill-track"><span style="--level: 92%"></span></div>
             </article>
             <article class="skill-card">
               <div class="skill-icon skill-icon-css" aria-hidden="true">#</div>
               <h3>CSS</h3>
-              <p>Responsive layouts, modern styling, and animations.</p>
+              <p data-i18n="skills.css">Moslashuvchan maketlar, zamonaviy uslublar va animatsiyalar.</p>
               <div class="skill-track"><span style="--level: 92%"></span></div>
             </article>
             <article class="skill-card">
               <div class="skill-icon skill-icon-js">JS</div>
               <h3>JavaScript</h3>
-              <p>Interactive interfaces that respond smoothly to users.</p>
+              <p data-i18n="skills.js">Foydalanuvchiga tezkor javob beruvchi interaktiv interfeyslar.</p>
               <div class="skill-track"><span style="--level: 78%"></span></div>
             </article>
             <article class="skill-card">
               <div class="skill-icon skill-icon-scss">S</div>
               <h3>SCSS</h3>
-              <p>Organized, reusable styles with a modular structure.</p>
+              <p data-i18n="skills.scss">Modulli tuzilmadagi tartibli va qayta ishlatiladigan stillar.</p>
               <div class="skill-track"><span style="--level: 84%"></span></div>
             </article>
             <article class="skill-card">
@@ -185,7 +200,7 @@
                 GH
               </div>
               <h3>GitHub</h3>
-              <p>Version control, project collaboration, and code hosting.</p>
+              <p data-i18n="skills.github">Versiyalar nazorati, hamkorlik va kod joylash.</p>
               <div class="skill-track"><span style="--level: 76%"></span></div>
             </article>
             <article class="skill-card">
@@ -193,7 +208,7 @@
                 N
               </div>
               <h3>Netlify</h3>
-              <p>Deploying and hosting websites online.</p>
+              <p data-i18n="skills.netlify">Saytlarni internetga joylash va hosting qilish.</p>
               <div class="skill-track"><span style="--level: 76%"></span></div>
             </article>
           </div>
@@ -204,40 +219,87 @@
         <div class="container">
           <div class="portfolio-heading">
             <div class="section-heading">
-              <p class="eyebrow">Selected projects</p>
-              <h2>Recent <span>work</span></h2>
+              <p class="eyebrow" data-i18n="portfolio.label">Tanlangan loyihalar</p>
+              <h2><span data-i18n="portfolio.heading1">So‘nggi</span> <span data-i18n="portfolio.heading2">ishlar</span></h2>
             </div>
             <p class="portfolio-intro">
-              Explore projects I have worked on and browse their source code on
-              GitHub.
+              <span data-i18n="portfolio.intro">Men ishlagan loyihalarni ko‘ring va ularning GitHub’dagi manba kodini ko‘zdan kechiring.</span>
             </p>
           </div>
           <div class="projects-grid">
             <article class="project-card">
-              <div class="project-art project-art-one">
+              <div class="project-art project-art-korzinka">
                 <a
-                  class="live-project-preview"
+                  class="project-image-link"
+                  href="https://korzinkaclone.netlify.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Korzinka saytini ko‘rish"
+                  data-i18n-aria-label="portfolio.visitLive"
+                  data-project-name="Korzinka"
+                >
+                  <img
+                    src="images/korzinka-project.png"
+                    alt="Korzinka Go onlayn do‘konining bosh sahifasi"
+                    data-i18n-alt="portfolio.korzinkaAlt"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
+              </div>
+              <div class="project-meta">
+                <div>
+                  <h3>Korzinka</h3>
+                  <p data-i18n="portfolio.projectInfo">Jonli sayt va GitHub’dagi manba kodi</p>
+                </div>
+                <a
+                  class="project-arrow"
+                  href="https://github.com/MMM7788i/korzinka-.git"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Korzinka GitHub repozitoriyini ko‘rish"
+                  data-i18n-aria-label="portfolio.viewRepo"
+                  data-project-name="Korzinka"
+                  >↗</a
+                >
+              </div>
+              <div class="project-tags">
+                <span>Netlify</span><span>GitHub</span>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-art project-art-infinizai">
+                <a
+                  class="project-image-link"
                   href="https://infinizai44.netlify.app"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Visit the Infinizai44 live website"
+                  aria-label="Infinizai44 saytiga o‘tish"
+                  data-i18n-aria-label="portfolio.visitLive"
+                  data-project-name="Infinizai44"
                 >
-                  <span class="live-project-status">LIVE WEBSITE</span>
-                  <strong>MMM7788i<span>/infinizai44</span></strong>
-                  <span class="live-project-visit">Visit website ↗</span>
+                  <img
+                    src="images/infinizai-project.png"
+                    alt="Infinizai o‘yin sayti bosh sahifasi"
+                    data-i18n-alt="portfolio.infinizaiAlt"
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </a>
               </div>
               <div class="project-meta">
                 <div>
                   <h3>Infinizai44</h3>
-                  <p>Live website and source code on GitHub</p>
+                  <p data-i18n="portfolio.projectInfo">Jonli sayt va GitHub’dagi manba kodi</p>
                 </div>
                 <a
                   class="project-arrow"
                   href="https://github.com/MMM7788i/infinizai44"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="View Infinizai44 GitHub repository"
+                  aria-label="Infinizai44 GitHub repozitoriyini ko‘rish"
+                  data-i18n-aria-label="portfolio.viewRepo"
+                  data-project-name="Infinizai44"
                   >↗</a
                 >
               </div>
@@ -246,30 +308,38 @@
               </div>
             </article>
             <article class="project-card">
-              <div class="project-art project-art-two">
+              <div class="project-art project-art-community">
                 <a
-                  class="live-project-preview"
+                  class="project-image-link"
                   href="https://community23.netlify.app"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Visit the Community live website"
+                  aria-label="Community saytiga o‘tish"
+                  data-i18n-aria-label="portfolio.visitLive"
+                  data-project-name="Community"
                 >
-                  <span class="live-project-status">LIVE WEBSITE</span>
-                  <strong>MMM7788i<span>/community</span></strong>
-                  <span class="live-project-visit">Visit website ↗</span>
+                  <img
+                    src="images/community-project.png"
+                    alt="Finsweet kompaniya sayti bosh sahifasi"
+                    data-i18n-alt="portfolio.communityAlt"
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </a>
               </div>
               <div class="project-meta">
                 <div>
                   <h3>Community</h3>
-                  <p>Live website and source code on GitHub</p>
+                  <p data-i18n="portfolio.projectInfo">Jonli sayt va GitHub’dagi manba kodi</p>
                 </div>
                 <a
                   class="project-arrow"
                   href="https://github.com/MMM7788i/community"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="View Community GitHub repository"
+                  aria-label="Community GitHub repozitoriyini ko‘rish"
+                  data-i18n-aria-label="portfolio.viewRepo"
+                  data-project-name="Community"
                   >↗</a
                 >
               </div>
@@ -278,30 +348,38 @@
               </div>
             </article>
             <article class="project-card">
-              <div class="project-art project-art-three">
+              <div class="project-art project-art-eleven">
                 <a
-                  class="live-project-preview"
+                  class="project-image-link"
                   href="https://11name.netlify.app"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Visit the 11 live website"
+                  aria-label="11 saytiga o‘tish"
+                  data-i18n-aria-label="portfolio.visitLive"
+                  data-project-name="11"
                 >
-                  <span class="live-project-status">LIVE WEBSITE</span>
-                  <strong>MMM7788i<span>/11</span></strong>
-                  <span class="live-project-visit">Visit website ↗</span>
+                  <img
+                    src="images/11-project.png"
+                    alt="iSpace onlayn do‘koni bosh sahifasi"
+                    data-i18n-alt="portfolio.elevenAlt"
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </a>
               </div>
               <div class="project-meta">
                 <div>
                   <h3>11</h3>
-                  <p>Live website and source code on GitHub</p>
+                  <p data-i18n="portfolio.projectInfo">Jonli sayt va GitHub’dagi manba kodi</p>
                 </div>
                 <a
                   class="project-arrow"
                   href="https://github.com/MMM7788i/11"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="View 11 GitHub repository"
+                  aria-label="11 GitHub repozitoriyini ko‘rish"
+                  data-i18n-aria-label="portfolio.viewRepo"
+                  data-project-name="11"
                   >↗</a
                 >
               </div>
@@ -310,30 +388,38 @@
               </div>
             </article>
             <article class="project-card">
-              <div class="project-art project-art-one">
+              <div class="project-art project-art-freebies">
                 <a
-                  class="live-project-preview"
+                  class="project-image-link"
                   href="https://freebies45.netlify.app"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Visit the Freebies live website"
+                  aria-label="Freebies saytiga o‘tish"
+                  data-i18n-aria-label="portfolio.visitLive"
+                  data-project-name="Freebies"
                 >
-                  <span class="live-project-status">LIVE WEBSITE</span>
-                  <strong>MMM7788i<span>/freebies</span></strong>
-                  <span class="live-project-visit">Visit website ↗</span>
+                  <img
+                    src="images/freebies-project.png"
+                    alt="LaslesVPN bosh sahifasi"
+                    data-i18n-alt="portfolio.freebiesAlt"
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </a>
               </div>
               <div class="project-meta">
                 <div>
                   <h3>Freebies</h3>
-                  <p>Live website and source code on GitHub</p>
+                  <p data-i18n="portfolio.projectInfo">Jonli sayt va GitHub’dagi manba kodi</p>
                 </div>
                 <a
                   class="project-arrow"
                   href="https://github.com/MMM7788i/freebies"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="View Freebies GitHub repository"
+                  aria-label="Freebies GitHub repozitoriyini ko‘rish"
+                  data-i18n-aria-label="portfolio.viewRepo"
+                  data-project-name="Freebies"
                   >↗</a
                 >
               </div>
@@ -342,30 +428,38 @@
               </div>
             </article>
             <article class="project-card">
-              <div class="project-art project-art-two">
+              <div class="project-art project-art-soft">
                 <a
-                  class="live-project-preview"
+                  class="project-image-link"
                   href="https://soft68.netlify.app"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Visit the Soft live website"
+                  aria-label="Soft saytiga o‘tish"
+                  data-i18n-aria-label="portfolio.visitLive"
+                  data-project-name="Soft"
                 >
-                  <span class="live-project-status">LIVE WEBSITE</span>
-                  <strong>MMM7788i<span>/soft</span></strong>
-                  <span class="live-project-visit">Visit website ↗</span>
+                  <img
+                    src="images/soft-project.png"
+                    alt="Soft Point xizmat sahifasi"
+                    data-i18n-alt="portfolio.softAlt"
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </a>
               </div>
               <div class="project-meta">
                 <div>
                   <h3>Soft</h3>
-                  <p>Live website and source code on GitHub</p>
+                  <p data-i18n="portfolio.projectInfo">Jonli sayt va GitHub’dagi manba kodi</p>
                 </div>
                 <a
                   class="project-arrow"
                   href="https://github.com/MMM7788i/soft.git"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="View Soft GitHub repository"
+                  aria-label="Soft GitHub repozitoriyini ko‘rish"
+                  data-i18n-aria-label="portfolio.viewRepo"
+                  data-project-name="Soft"
                   >↗</a
                 >
               </div>
@@ -374,30 +468,38 @@
               </div>
             </article>
             <article class="project-card">
-              <div class="project-art project-art-three">
+              <div class="project-art project-art-porten">
                 <a
-                  class="live-project-preview"
+                  class="project-image-link"
                   href="https://porten16.netlify.app"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Visit the Porten live website"
+                  aria-label="Porten saytiga o‘tish"
+                  data-i18n-aria-label="portfolio.visitLive"
+                  data-project-name="Porten"
                 >
-                  <span class="live-project-status">LIVE WEBSITE</span>
-                  <strong>MMM7788i<span>/porten</span></strong>
-                  <span class="live-project-visit">Visit website ↗</span>
+                  <img
+                    src="images/porten-project.png"
+                    alt="Porten erkaklar kiyimlari do‘koni bosh sahifasi"
+                    data-i18n-alt="portfolio.portenAlt"
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </a>
               </div>
               <div class="project-meta">
                 <div>
                   <h3>Porten</h3>
-                  <p>Live website and source code on GitHub</p>
+                  <p data-i18n="portfolio.projectInfo">Jonli sayt va GitHub’dagi manba kodi</p>
                 </div>
                 <a
                   class="project-arrow"
                   href="https://github.com/MMM7788i/porten"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="View Porten GitHub repository"
+                  aria-label="Porten GitHub repozitoriyini ko‘rish"
+                  data-i18n-aria-label="portfolio.viewRepo"
+                  data-project-name="Porten"
                   >↗</a
                 >
               </div>
@@ -406,30 +508,38 @@
               </div>
             </article>
             <article class="project-card">
-              <div class="project-art project-art-one">
+              <div class="project-art project-art-mohid">
                 <a
-                  class="live-project-preview"
+                  class="project-image-link"
                   href="https://mohid1.netlify.app"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Visit the Mohid1 live website"
+                  aria-label="Mohid1 saytiga o‘tish"
+                  data-i18n-aria-label="portfolio.visitLive"
+                  data-project-name="Mohid1"
                 >
-                  <span class="live-project-status">LIVE WEBSITE</span>
-                  <strong>Mohid1</strong>
-                  <span class="live-project-visit">Visit website ↗</span>
+                  <img
+                    src="images/mohid-project.png"
+                    alt="Mohid aqlli soatlar do‘koni bosh sahifasi"
+                    data-i18n-alt="portfolio.mohidAlt"
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </a>
               </div>
               <div class="project-meta">
                 <div>
                   <h3>Mohid1</h3>
-                  <p>Live website and source code on GitHub</p>
+                  <p data-i18n="portfolio.projectInfo">Jonli sayt va GitHub’dagi manba kodi</p>
                 </div>
                 <a
                   class="project-arrow"
                   href="https://github.com/MMM7788i/mohid"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="View Mohid1 GitHub repository"
+                  aria-label="Mohid1 GitHub repozitoriyini ko‘rish"
+                  data-i18n-aria-label="portfolio.viewRepo"
+                  data-project-name="Mohid1"
                   >↗</a
                 >
               </div>
@@ -444,40 +554,42 @@
       <section class="section contact-section" id="contact">
         <div class="container contact-panel">
           <div class="contact-copy">
-            <p class="eyebrow">Have a project in mind?</p>
-            <h2>Let's build your<br /><span>next big idea.</span></h2>
+            <p class="eyebrow" data-i18n="contact.label">Loyihangiz bormi?</p>
+            <h2><span data-i18n="contact.heading1">Keling, keyingi</span><br /><span data-i18n="contact.heading2">katta g‘oyangizni ro‘yobga chiqaramiz.</span></h2>
             <p>
-              Have a question or a project in mind? Send me a message using the
-              form below.
+              <span data-i18n="contact.intro">Savolingiz yoki loyihangiz bormi? Quyidagi shakl orqali menga xabar yuboring.</span>
             </p>
           </div>
           <form class="contact-form">
-            <label for="contact-name">Your name</label>
+            <label for="contact-name" data-i18n="contact.name">Ismingiz</label>
             <input
               id="contact-name"
               name="name"
               type="text"
-              placeholder="Enter your name"
+              placeholder="Ismingizni kiriting"
+              data-i18n-placeholder="contact.namePlaceholder"
               required
             />
-            <label for="contact-surname">Your surname</label>
+            <label for="contact-surname" data-i18n="contact.surname">Familiyangiz</label>
             <input
               id="contact-surname"
               name="surname"
               type="text"
-              placeholder="Enter your surname"
+              placeholder="Familiyangizni kiriting"
+              data-i18n-placeholder="contact.surnamePlaceholder"
               required
             />
-            <label for="contact-message">Your message</label>
+            <label for="contact-message" data-i18n="contact.message">Xabaringiz</label>
             <textarea
               id="contact-message"
               name="message"
               rows="3"
-              placeholder="Tell me about your project..."
+              placeholder="Loyihangiz haqida yozing..."
+              data-i18n-placeholder="contact.messagePlaceholder"
               required
             ></textarea>
             <button class="button button-primary" type="submit">
-              Send message
+              <span data-i18n="contact.send">Xabar yuborish</span>
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13" />
               </svg>
@@ -490,14 +602,19 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <a class="brand" href="#top" aria-label="Back to top"
-          >M<span>.</span></a
+        <a
+          class="brand"
+          href="#top"
+          aria-label="Sahifa boshiga qaytish"
+          data-i18n-aria-label="footer.back"
         >
+          M<span>.</span>
+        </a>
         <p>
-          © <span id="current-year"></span> Muhammad-Ali Mardonov. All rights
-          reserved.
+          © <span id="current-year"></span> Muhammad-Ali Mardonov.
+          <span data-i18n="footer.rights">Barcha huquqlar himoyalangan.</span>
         </p>
-        <a class="back-to-top" href="#top">Back to top ↑</a>
+        <a class="back-to-top" href="#top"><span data-i18n="footer.back">Yuqoriga</span> ↑</a>
       </div>
     </footer>
   </body>

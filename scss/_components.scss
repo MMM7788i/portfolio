@@ -45,7 +45,7 @@
 
 .button-quiet {
   color: $color-text;
-  border-color: rgb(255 255 255 / 16%);
+  border-color: var(--color-border-strong);
 }
 
 .button-quiet:hover {
@@ -106,7 +106,7 @@
 
 .stat-card {
   padding: 17px 18px;
-  border: 1px solid rgb(255 255 255 / 7%);
+  border: 1px solid var(--color-border);
   border-radius: 14px;
   background: $color-surface;
 }
@@ -141,7 +141,7 @@
 
 .skill-card {
   padding: 28px;
-  border: 1px solid rgb(255 255 255 / 7%);
+  border: 1px solid var(--color-border);
   border-radius: 18px;
   background: $color-surface;
   transition:
@@ -211,7 +211,7 @@
   margin-top: 22px;
   overflow: hidden;
   border-radius: 99px;
-  background: rgb(255 255 255 / 8%);
+  background: var(--color-border);
 }
 
 .skill-track span {
@@ -231,8 +231,65 @@
   min-height: 280px;
   overflow: hidden;
   place-items: center;
-  border: 1px solid rgb(255 255 255 / 7%);
+  border: 1px solid var(--color-border);
   border-radius: 18px;
+}
+
+.project-art.project-art-korzinka {
+  min-height: 0;
+  aspect-ratio: 1.5;
+}
+
+.project-art.project-art-infinizai {
+  min-height: 0;
+  aspect-ratio: 1.5;
+}
+
+.project-art.project-art-community {
+  min-height: 0;
+  aspect-ratio: 1.5;
+}
+
+.project-art.project-art-eleven {
+  min-height: 0;
+  aspect-ratio: 1.5;
+}
+
+.project-art.project-art-freebies {
+  min-height: 0;
+  aspect-ratio: 1.5;
+}
+
+.project-art.project-art-soft {
+  min-height: 0;
+  aspect-ratio: 1.5;
+}
+
+.project-art.project-art-porten {
+  min-height: 0;
+  aspect-ratio: 1.5;
+}
+
+.project-art.project-art-mohid {
+  min-height: 0;
+  aspect-ratio: 1.5;
+}
+
+.project-image-link,
+.project-image-link img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.project-image-link img {
+  object-fit: cover;
+  object-position: center;
+  transition: transform 220ms ease;
+}
+
+.project-image-link:hover img {
+  transform: scale(1.035);
 }
 
 .project-art-one {
@@ -544,7 +601,7 @@
   grid-template-columns: 0.9fr 1fr;
   gap: 64px;
   padding: 58px;
-  border: 1px solid rgb(255 255 255 / 8%);
+  border: 1px solid var(--color-border);
   border-radius: 24px;
   background:
     radial-gradient(ellipse at 0% 100%, rgb(101 237 104 / 8%), transparent 50%),
@@ -568,7 +625,7 @@
 
 .contact-form label {
   margin-top: 5px;
-  color: #e6e9ef;
+  color: $color-text;
   font-size: 0.82rem;
   font-weight: 600;
 }
@@ -577,16 +634,16 @@
 .contact-form textarea {
   width: 100%;
   padding: 12px 14px;
-  border: 1px solid rgb(255 255 255 / 11%);
+  border: 1px solid var(--color-border-strong);
   border-radius: 10px;
   color: $color-text;
-  background: #1c212c;
+  background: $color-inset;
   resize: vertical;
 }
 
 .contact-form input::placeholder,
 .contact-form textarea::placeholder {
-  color: #777f8e;
+  color: $color-muted;
 }
 
 .contact-form .button {
@@ -608,7 +665,7 @@
 }
 
 .site-footer {
-  border-top: 1px solid rgb(255 255 255 / 7%);
+  border-top: 1px solid var(--color-border);
 }
 
 .footer-inner {
